@@ -1,4 +1,4 @@
-@'
+
 # LED Indicator PCB
 
 A simple 5V DC LED indicator circuit designed using KiCad.
@@ -56,4 +56,4 @@ PCB design and manufacturing files are prepared. The physical PCB has not yet be
 ## Software
 
 - KiCad
-'@ | Set-Content -Path README.md -Encoding UTF8
+ | Set-Content -Path README.md -Encoding UTF8
